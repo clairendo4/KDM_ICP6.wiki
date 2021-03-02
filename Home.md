@@ -71,10 +71,13 @@ Case 10
 ![](https://github.com/clairendo4/KDM_ICP6/blob/main/SCREENSHOTS/case10/lda%20visualization.png)
 Case 11
 ![](https://github.com/clairendo4/KDM_ICP6/blob/main/SCREENSHOTS/CASE11/lda%20visualization.png)
+
 Case 12
 ![](https://github.com/clairendo4/KDM_ICP6/tree/main/SCREENSHOTS/case12)
+
 Case 13
 ![](https://github.com/clairendo4/KDM_ICP6/tree/main/SCREENSHOTS/case13)
+
 Case 14
 ![](https://github.com/clairendo4/KDM_ICP6/blob/main/SCREENSHOTS/case14/lda%20visualization.png)
 
