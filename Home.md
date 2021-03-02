@@ -17,7 +17,7 @@ I will be changing the values of these three parameters and displaying my result
 **The table below shows the different values I chose for my hyperparameters and their coherence score as well as a brief observation. I will be changing the values of these three parameters and displaying my results**
 
 Please refer to this link for better visualization of table meanwhile i copied and pasted the table below but it is better if viewed from the link provided
-![](https://github.com/clairendo4/KDM_ICP6/blob/main/TABLE-HYPERPARAMETERS.pdf)
+https://github.com/clairendo4/KDM_ICP6/blob/main/TABLE-HYPERPARAMETERS.pdf
 
 **TABLE WITH HYPERPARAMETERS AND JUSTIFICATION OF WHY I CHOSE THE VALUES SEEN**
 	Num_ of _Topics	Alpha	Eta	Coherence score	LDA visualization observation/reason why I chose hyperparameter values
