@@ -9,7 +9,7 @@ The objective of this ICP is to learn how to train our model for LDA tasks and h
 _**2)Run the source code multiple times (7 to 10timesminimum) and in each of these runs do the following:**_
 _**a.Pick 3 hyperparameters and change their values (you may need to find the allowable values for those hyper parameters). **_
 For this task, I will be working with the following parameters;
-1. ****Alpha(Document-topic density): ****This hyperparameter controls the prior distribution over topic weights in each document. From my understanding, Alpha is responsible for smoothing the document preferences over topics and thus changing its value should have an impact when plotting the distribution of topic weights for the same document under models fit with different alpha values
+**1. Alpha(Document-topic density): **This hyperparameter controls the prior distribution over topic weights in each document. From my understanding, Alpha is responsible for smoothing the document preferences over topics and thus changing its value should have an impact when plotting the distribution of topic weights for the same document under models fit with different alpha values
 Source: http://ethen8181.github.io/machine-learning/clustering/topic_model/LDA.html
 1. **Eta(Word topic density):** this parameter is for the prior distribution over word weights in each topic
 1. **Number of Topics:** the number of topics parameter represents the value for the number of expected latent topics to be extracted from the training corpus
