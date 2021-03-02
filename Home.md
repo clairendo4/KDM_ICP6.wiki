@@ -1,5 +1,5 @@
 **ICP6 PRESENTATION**
-**DESCRIPTION ABOUT THE ICP**
+* **DESCRIPTION ABOUT THE ICP**
 This ICP focuses on LDA which is a process of generating a list of topics from a text corpus where we have to specify the number of topics we are looking for. LDA uses probability to determine if a word belongs to a topic. In this ICP, we will be doing some hands on training of LDA. A source code has been provided alongside an amazon reviews dataset which we will be working with. Using the provided source code and the reviews dataset, we will play around with hyperparameters in the source code and compare our results with the base parameters and other values we chose.
 
 **OBJECTIVE OF THE ICP**
