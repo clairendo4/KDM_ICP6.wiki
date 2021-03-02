@@ -76,7 +76,7 @@ Case 12
 ![](https://github.com/clairendo4/KDM_ICP6/blob/main/SCREENSHOTS/case12/lda%20visualization.png)
 
 Case 13
-![](https://github.com/clairendo4/KDM_ICP6/tree/main/SCREENSHOTS/case13)
+![](https://github.com/clairendo4/KDM_ICP6/blob/main/SCREENSHOTS/case13/LDA%20VIS.png)
 
 Case 14
 ![](https://github.com/clairendo4/KDM_ICP6/blob/main/SCREENSHOTS/case14/lda%20visualization.png)
