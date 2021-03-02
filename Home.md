@@ -1,9 +1,11 @@
-ICP6
-DESCRIPTION ABOUT THE ICP
+**ICP6 PRESENTATION**
+**DESCRIPTION ABOUT THE ICP**
 This ICP focuses on LDA which is a process of generating a list of topics from a text corpus where we have to specify the number of topics we are looking for. LDA uses probability to determine if a word belongs to a topic. In this ICP, we will be doing some hands on training of LDA. A source code has been provided alongside an amazon reviews dataset which we will be working with. Using the provided source code and the reviews dataset, we will play around with hyperparameters in the source code and compare our results with the base parameters and other values we chose.
-OBJECTIVE OF THE ICP
+
+**OBJECTIVE OF THE ICP**
 The objective of this ICP is to learn how to train our model for LDA tasks and how to analyze results based on the parameters provided. Also our goal is to run the source codes many times while changing the values of our hyperparameters to see if there would be an improvement in our model or not. This can help us learn how hyperparameters affect topic modelling and how to wisely chose them during LDA tasks
-DESIGN AND IMPLEMENTATION(SCREENSHOTS AND EXPLANATIONS)
+
+**DESIGN AND IMPLEMENTATION(SCREENSHOTS AND EXPLANATIONS)**
 2)Run the source code multiple times (7 to 10timesminimum) and in each of these runs do the following:
 a.Pick 3 hyperparameters and change their values (you may need to find the allowable values for those hyper parameters). 
 For this task, I will be working with the following parameters;
@@ -32,17 +34,17 @@ Case 14
 5	asymmetric	1.0	0.3635594493196759	Since I noticed from my previous parameter alterations that when I set eta to a higher value but not too high precisely 1.0 and alpha as asymmetric, I see some good results I decided to reduce the number of topics to see if I get improvements on my visualization and we can see here that , changing the number of topics to 5 and using the values stated above, we notice we are getting the lowest coherent score from all my runs but the lda visualization looks good, no overlaps and with topic 1 covering 62% of the tokens 
 
 
-Note once you picked the 
-3 hyperparameters you need to use them for all the other runs but only need to change the values.
-b. Find the coherence score and record it.
+
+**b. Find the coherence score and record it.**
 I have recorded the coherence scores on the table above
-c.show your pyLDAvis visualization.
+**c.show your pyLDAvis visualization.**
 First I will start by showing the LDAvis visualization for our base parameters which where (alpha=auto, eta=0.61 and num_topics =7)
 
-Screenshots
+**Screenshots**
 Below are the screenshots for each of the cases on the table above, I have explained my observations on the last column. Screenshots of the codes can be found at    for every case
 
 Case1 
+![](https://github.com/clairendo4/KDM_ICP6/blob/main/SCREENSHOTS/case1/lda%20visualization.png)
 Case 2
 Case 3
 Case 4
