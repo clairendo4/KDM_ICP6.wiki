@@ -46,18 +46,32 @@ Below are the screenshots for each of the cases on the table above, I have expla
 Case1 
 ![](https://github.com/clairendo4/KDM_ICP6/blob/main/SCREENSHOTS/case1/lda%20visualization.png)
 Case 2
+![](https://github.com/clairendo4/KDM_ICP6/blob/main/SCREENSHOTS/case2/lda%20visualization.png)
+![](https://github.com/clairendo4/KDM_ICP6/blob/main/SCREENSHOTS/case2/LDAvis.png)
 Case 3
+![](https://github.com/clairendo4/KDM_ICP6/blob/main/SCREENSHOTS/case3/lda%20visualization.png)
 Case 4
+![](https://github.com/clairendo4/KDM_ICP6/blob/main/SCREENSHOTS/case4/lda%20vis.png)
 Case 5
+![](https://github.com/clairendo4/KDM_ICP6/blob/main/SCREENSHOTS/case5/lda%20visualization.png)
 Case 6
+![](https://github.com/clairendo4/KDM_ICP6/blob/main/SCREENSHOTS/case6/lda%20visualiztion.png)
 Case 7
+![](https://github.com/clairendo4/KDM_ICP6/blob/main/SCREENSHOTS/case7/lda%20visualization.png)
 Case 8
+![](https://github.com/clairendo4/KDM_ICP6/blob/main/SCREENSHOTS/case%208/LDA%20visualiztion.png)
 Case 9
+![](https://github.com/clairendo4/KDM_ICP6/blob/main/SCREENSHOTS/case9/lda%20visualiztion.png)
 Case 10
+![](https://github.com/clairendo4/KDM_ICP6/blob/main/SCREENSHOTS/case10/lda%20visualization.png)
 Case 11
+![](https://github.com/clairendo4/KDM_ICP6/blob/main/SCREENSHOTS/CASE11/lda%20visualization.png)
 Case 12
+![](https://github.com/clairendo4/KDM_ICP6/tree/main/SCREENSHOTS/case12)
 Case 13
+![](https://github.com/clairendo4/KDM_ICP6/tree/main/SCREENSHOTS/case13)
 Case 14
+![](https://github.com/clairendo4/KDM_ICP6/blob/main/SCREENSHOTS/case14/lda%20visualization.png)
 Write down the coherence scores, the 3 hyperparameters and their values, and compare them with each other and with the base line source code values (coherence score = 0.423).
 4)Justify your selection of 3 hyperparameters and their respective values in each of these runs. 
 I chose these three parameters because, during my research on LDA topic modelling parameters , , eta and alpha were the top common ones I came across, it was a little  hard to understand their roles theoretically so I decided to use them in the code so I can see how the affect the results of our runs. As for number of topics, I was interested in this parameter because as we know we are currently on topic modelling and our goal is identifying topics from a set of documents so the number of topics parameter should play an important role in this.
@@ -67,14 +81,15 @@ In my opinion, the best value I selected was for case 14 and this is because my 
 
 
 
-CONCLUSION
-i)What I learned from the ICP
-This ICP was very helpful for me as I understood the concepts surrounding  LDA topic modelling and the various hyperparameters used during model training.  I learned about alpha which is a parameter which handles topic distribution per document and eta handles word distribution per topic. I found these two parameters to be very important. Moreso, I was able to play around with values of some of the hyperparameters and see how the LDA visualization looks like with each value. 
+**CONCLUSION**
+**i)What I learned from the ICP**
+This ICP was very helpful for me as I understood the concepts surrounding  LDA topic modelling and the various hyperparameters used during model training.  I learned about alpha which is a parameter which handles topic distribution per document and eta handles word distribution per topic. I found these two parameters to be very important. More so, I was able to play around with values of some of the hyperparameters and see how the LDA visualization looks like with each value. 
 
 
-ii)Challenges faced in the ICP
+**ii)Challenges faced in the ICP**
 The only challenge I faced was at the beginning of my ICP, trying to understand what are the best values to use for the hyperparameters I chose but after running the code for 14times with different values each time, I became more comfortable with how the hyperparameters affect the model
  SCREENSHOT OF GITHUB REPOSITORY
+![](https://github.com/clairendo4/KDM_ICP6/blob/main/SCREENSHOTS/screenshot%20of%20github%20repository.png)
 VIDEO LINK
 
 
