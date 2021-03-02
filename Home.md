@@ -72,14 +72,12 @@ Case 13
 ![](https://github.com/clairendo4/KDM_ICP6/tree/main/SCREENSHOTS/case13)
 Case 14
 ![](https://github.com/clairendo4/KDM_ICP6/blob/main/SCREENSHOTS/case14/lda%20visualization.png)
-Write down the coherence scores, the 3 hyperparameters and their values, and compare them with each other and with the base line source code values (coherence score = 0.423).
-4)Justify your selection of 3 hyperparameters and their respective values in each of these runs. 
+
+**4)Justify your selection of 3 hyperparameters and their respective values in each of these runs. **
 I chose these three parameters because, during my research on LDA topic modelling parameters , , eta and alpha were the top common ones I came across, it was a little  hard to understand their roles theoretically so I decided to use them in the code so I can see how the affect the results of our runs. As for number of topics, I was interested in this parameter because as we know we are currently on topic modelling and our goal is identifying topics from a set of documents so the number of topics parameter should play an important role in this.
  The last column of my table justifies why I chose a particular value 
-5)In your opinion, for each of these 3 hyperparameters what is the best value and why ?
+**5)In your opinion, for each of these 3 hyperparameters what is the best value and why ?**
 In my opinion, the best value I selected was for case 14 and this is because my LDA visualization was clean and you could see how the topics are spaced out unlike the other cases where we had lots of overlaps. Also the coherent score for this case was 36% and this made me realize that the coherence score could be higher as in case 10 which recorded my highest coherence score of 50% but the lda visualization is not the best.  
-
-
 
 **CONCLUSION**
 **i)What I learned from the ICP**
