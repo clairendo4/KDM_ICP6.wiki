@@ -23,50 +23,50 @@ https://github.com/clairendo4/KDM_ICP6/blob/main/TABLE-HYPERPARAMETERS.pdf
 ![](https://github.com/clairendo4/KDM_ICP6/blob/main/SCREENSHOTS/Table/table1.1.png)
 ![](https://github.com/clairendo4/KDM_ICP6/blob/main/SCREENSHOTS/Table/table1.2.png)
 ![](https://github.com/clairendo4/KDM_ICP6/blob/main/SCREENSHOTS/Table/table1.3.png)
-![](https://github.com/clairendo4/KDM_ICP6/blob/main/SCREENSHOTS/Table/table1.4.png}
+![](https://github.com/clairendo4/KDM_ICP6/blob/main/SCREENSHOTS/Table/table1.4.png)
 ![](https://github.com/clairendo4/KDM_ICP6/blob/main/SCREENSHOTS/Table/table%201.5.png)
 
 
 
 * **b. Find the coherence score and record it.**
 I have recorded the coherence scores on the table above
-* **c.show your pyLDAvis visualization.**
+* **c. show your pyLDAvis visualization.**
 First I will start by showing the LDAvis visualization for our base parameters which where (alpha=auto, eta=0.61 and num_topics =7)
 
-* **Screenshots**
+**SCREENSHOTS**
 Below are the screenshots for each of the cases on the table above, I have explained my observations on the last column. Screenshots of the codes can be found at    for every case
 
-Case1 
+**Case1** 
 ![](https://github.com/clairendo4/KDM_ICP6/blob/main/SCREENSHOTS/case1/lda%20visualization.png)
-Case 2
+**Case 2**
 ![](https://github.com/clairendo4/KDM_ICP6/blob/main/SCREENSHOTS/case2/lda%20visualization.png)
 ![](https://github.com/clairendo4/KDM_ICP6/blob/main/SCREENSHOTS/case2/LDAvis.png)
-Case 3
+**Case 3**
 ![](https://github.com/clairendo4/KDM_ICP6/blob/main/SCREENSHOTS/case3/lda%20visualization.png)
-Case 4
+**Case 4**
 ![](https://github.com/clairendo4/KDM_ICP6/blob/main/SCREENSHOTS/case4/lda%20vis.png)
-Case 5
+**Case 5**
 ![](https://github.com/clairendo4/KDM_ICP6/blob/main/SCREENSHOTS/case5/lda%20visualization.png)
-Case 6
+**Case 6**
 ![](https://github.com/clairendo4/KDM_ICP6/blob/main/SCREENSHOTS/case6/lda%20visualiztion.png)
-Case 7
+**Case 7**
 ![](https://github.com/clairendo4/KDM_ICP6/blob/main/SCREENSHOTS/case7/lda%20visualization.png)
-Case 8
+**Case 8**
 ![](https://github.com/clairendo4/KDM_ICP6/blob/main/SCREENSHOTS/case%208/LDA%20visualiztion.png)
-Case 9
+**Case 9**
 ![](https://github.com/clairendo4/KDM_ICP6/blob/main/SCREENSHOTS/case9/lda%20visualiztion.png)
-Case 10
+**Case 10**
 ![](https://github.com/clairendo4/KDM_ICP6/blob/main/SCREENSHOTS/case10/lda%20visualization.png)
-Case 11
+**Case 11**
 ![](https://github.com/clairendo4/KDM_ICP6/blob/main/SCREENSHOTS/CASE11/lda%20visualization.png)
 
-Case 12
+**Case 12**
 ![](https://github.com/clairendo4/KDM_ICP6/blob/main/SCREENSHOTS/case12/lda%20visualization.png)
 
-Case 13
+**Case 13**
 ![](https://github.com/clairendo4/KDM_ICP6/blob/main/SCREENSHOTS/case13/LDA%20VIS.png)
 
-Case 14
+**Case 14**
 ![](https://github.com/clairendo4/KDM_ICP6/blob/main/SCREENSHOTS/case14/lda%20visualization.png)
 
 * **4)Justify your selection of 3 hyperparameters and their respective values in each of these runs. **
