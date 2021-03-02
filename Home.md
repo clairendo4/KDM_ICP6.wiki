@@ -95,7 +95,7 @@ The only challenge I faced was at the beginning of my ICP, trying to understand 
 ![](https://github.com/clairendo4/KDM_ICP6/blob/main/SCREENSHOTS/screenshot%20of%20github%20repository.png)
 VIDEO LINK
 
-
+https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=7e30b834-d464-4392-a7b1-acdf0060ca17
 
 
 
