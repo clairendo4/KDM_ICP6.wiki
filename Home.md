@@ -9,12 +9,17 @@ The objective of this ICP is to learn how to train our model for LDA tasks and h
 2)Run the source code multiple times (7 to 10timesminimum) and in each of these runs do the following:
 a.Pick 3 hyperparameters and change their values (you may need to find the allowable values for those hyper parameters). 
 For this task, I will be working with the following parameters;
-Alpha(Document-topic density): This hyperparameter controls the prior distribution over topic weights in each document. From my understanding, Alpha is responsible for smoothing the document preferences over topics and thus changing its value should have an impact when plotting the distribution of topic weights for the same document under models fit with different alpha values
+**Alpha(Document-topic density): **This hyperparameter controls the prior distribution over topic weights in each document. From my understanding, Alpha is responsible for smoothing the document preferences over topics and thus changing its value should have an impact when plotting the distribution of topic weights for the same document under models fit with different alpha values
 Source: http://ethen8181.github.io/machine-learning/clustering/topic_model/LDA.html
-Eta(Word topic density): this parameter is for the prior distribution over word weights in each topic
-Topic: the number of topics parameter represents the value for the number of expected latent topics to be extracted from the training corpus
+**Eta(Word topic density):** this parameter is for the prior distribution over word weights in each topic
+**Number of Topics:** the number of topics parameter represents the value for the number of expected latent topics to be extracted from the training corpus
 I will be changing the values of these three parameters and displaying my results
-The table below shows the different values I chose for my hyperparameters and their coherence score as well as a brief observation. I will be changing the values of these three parameters and displaying my results
+**The table below shows the different values I chose for my hyperparameters and their coherence score as well as a brief observation. I will be changing the values of these three parameters and displaying my results**
+
+Please refer to this link for better visualization of table meanwhile i copied and pasted the table below but it is better if viewed from the link provided
+![](https://github.com/clairendo4/KDM_ICP6/blob/main/TABLE-HYPERPARAMETERS.pdf)
+
+**TABLE WITH HYPERPARAMETERS AND JUSTIFICATION OF WHY I CHOSE THE VALUES SEEN**
 	Num_ of _Topics	Alpha	Eta	Coherence score	LDA visualization observation/reason why I chose hyperparameter values
 Baseline parameters	7	auto	0.61	0.3993986621605316	We notice an overlap in topic 7 and 8
 Case 1	7	symmetric	0.61	0.4040016372690112	For the first case I decided to maintain the eta and num_of_topics parameters but change the alpha parameter to see if alpha will have a big effect on our results. We notice an overlap with topics 4 and 8 as well as topics 1 and 3. Also the coherence score wasn’t much affected so lets reduce the number of topics and see if we solve the overlap issue or get better coherence score
